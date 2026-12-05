@@ -1,16 +1,16 @@
-# Story Factory — last run 2026-12-04 17:46 UTC
+# Story Factory — last run 2026-12-05 17:48 UTC
 
 | Attempt | Story | Editor scores | Result |
 |---|---|---|---|
-| classic · comedy | mountain-lab-desert-comedy | — | validator: a: colloquial word in Arabic (use Modern Standard Arabic) |
-| classic · investigation | — | — | failed: Unexpected token 'ي', ..."     "ar":يستريح {na"... is not valid JSON |
-| classic · investigation | mountain-lab-mystery | science 4, arabic 5, age 9, coherence 5, variety 4 | editor: Science: Fails to integrate concrete biology mechanisms or real named species concepts despite listed creature tags (wolf, bat, owl). Mentions vague bioluminescent bacteria without specific species/mechanisms.; Arabic: Uses strange verb choice 'خمش' (scratched/clawed like an animal) for digg |
+| classic · comedy | — | — | failed: Expected ',' or ']' after array element in JSON at position 5346 (line 183 column 7) |
+| classic · adventure | frozen-tracks | science 5, arabic 6, age 10, coherence 5, variety 6 | editor: Premise and science blur real Wood Frog adaptations (glucose accumulation in organs to prevent cellular freeze damage) with fiction (glowing secretions), confusing readers about actual biology.; In node 'hook' choice 'h-2', scientific name Rana sylvatica is injected directly into game narrat |
+| classic · strange | frozen-echo | science 4, arabic 5, age 8, coherence 5, variety 5 | editor: The science list includes 'mountain-o2' and 'cave-troglo', but the text mixes atmospheric pressure/high altitude with subterranean ice expansion in a confusing and scientifically inaccurate way (fissure freezing causing high-altitude barometric shifts makes no biological or physical sense).; |
 
-_Gemini requests this step: 9, tokens ≈ 127859_
+_Gemini requests this step: 11, tokens ≈ 134306_
 
-| marine · strange | midnight-trench-tide | science 4, arabic 6, age 8, coherence 5, variety 5 | editor: Science is vague and fictionalized: 'a massive carpet of deep-sea fauna moving like a machine' does not reflect real marine biology or species behavior.; Creatures listed in metadata ('mudskipper') are land-based/intertidal mudflat animals, but placed in the deep sea 'midnight zone' and 'tre |
-| marine · mystery | vent-whispers | science 7, arabic 5, age 9, coherence 7, variety 7 | editor: h-dive: Typo in Arabic text ('متبابِعاً' instead of 'متابعاً').; middle: Water expanding inside basalt does not create acoustic 'drumming' pulses in oceanography; hydrothermal vent humming or resonance typically stems from fluid dynamics/cavitation, not steam-like expansion pulses in deep li |
-| marine · suspense | tide-mystery | science 5, arabic 6, age 10, coherence 6, variety 5 | editor: b-4: Gender disagreement in Arabic ('السلطعون الصغير... مشيراً بمخالبها').; middle: Biologically flawed twist—mudskippers and clams do not form a resonant acoustic chorus using their shells. |
+| marine · adventure | vent-trench-mystery | science 7, arabic 7, age 10, coherence 7, variety 6 | editor: Node 'b' text and choices mention a drop-off and small fish, missing explicit integration of the declared 'seagrass-dugong' science theme or dugongs themselves.; Choice text in node 'd' uses 'محيطات' (oceans) vaguely in Arabic ('وسط المحيطات المظلمة') when referring to dark surroundings (الم |
+| marine · investigation | trench-pulse | science 7, arabic 5, age 8, coherence 6, variety 6 | editor: Typo in node 'b5' Arabic text: 'الظلاست' instead of 'الظلام'.; Transition in node 'c' jumps from deep ocean trench to shallow coral reef spawning instantly within the narrative structure without clear temporal passage for the player. |
+| marine · strange | trench-pulse | science 7, arabic 5, age 8, coherence 6, variety 6 | editor: Typo in node 'b5' Arabic text: 'الظلاست' instead of 'الظلام'.; Transition in node 'c' jumps from deep ocean trench to shallow coral reef spawning instantly within the narrative structure without clear temporal passage for the player. |
 
-_Gemini requests this step: 12, tokens ≈ 148612_
+_Gemini requests this step: 12, tokens ≈ 140276_
 
