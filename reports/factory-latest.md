@@ -1,16 +1,16 @@
-# Story Factory — last run 2026-12-05 17:48 UTC
+# Story Factory — last run 2026-12-06 17:42 UTC
 
 | Attempt | Story | Editor scores | Result |
 |---|---|---|---|
-| classic · comedy | — | — | failed: Expected ',' or ']' after array element in JSON at position 5346 (line 183 column 7) |
-| classic · adventure | frozen-tracks | science 5, arabic 6, age 10, coherence 5, variety 6 | editor: Premise and science blur real Wood Frog adaptations (glucose accumulation in organs to prevent cellular freeze damage) with fiction (glowing secretions), confusing readers about actual biology.; In node 'hook' choice 'h-2', scientific name Rana sylvatica is injected directly into game narrat |
-| classic · strange | frozen-echo | science 4, arabic 5, age 8, coherence 5, variety 5 | editor: The science list includes 'mountain-o2' and 'cave-troglo', but the text mixes atmospheric pressure/high altitude with subterranean ice expansion in a confusing and scientifically inaccurate way (fissure freezing causing high-altitude barometric shifts makes no biological or physical sense).; |
+| classic · adventure | silent-ridge-123 | science 3, arabic 4, age 9, coherence 4, variety 4 | editor: Science tags ('mountain-o2', 'cave-troglo') and creature tags ('snowy-owl', 'cave-centipede') are completely unused/unexplained in the text.; The twist is revealed prematurely and completely narrated in node 'middle' rather than discovered through gameplay. |
+| classic · mystery | frozen-tracks | science 4, arabic 3, age 8, coherence 4, variety 3 | editor: Node 'a': Science is stated textbook-style directly in the narrative prose rather than discovered through gameplay or observation.; Node 'a1' choice label: Severe Arabic typo/bad translation ('الدفوع' is incorrect; should be 'الاندفاع' or 'التقدم'). |
+| classic · suspense | swamp-whispers | — | failed: Gemini HTTP 503 (review) |
 
-_Gemini requests this step: 11, tokens ≈ 134306_
+_Gemini requests this step: 12, tokens ≈ 151404_
 
-| marine · adventure | vent-trench-mystery | science 7, arabic 7, age 10, coherence 7, variety 6 | editor: Node 'b' text and choices mention a drop-off and small fish, missing explicit integration of the declared 'seagrass-dugong' science theme or dugongs themselves.; Choice text in node 'd' uses 'محيطات' (oceans) vaguely in Arabic ('وسط المحيطات المظلمة') when referring to dark surroundings (الم |
-| marine · investigation | trench-pulse | science 7, arabic 5, age 8, coherence 6, variety 6 | editor: Typo in node 'b5' Arabic text: 'الظلاست' instead of 'الظلام'.; Transition in node 'c' jumps from deep ocean trench to shallow coral reef spawning instantly within the narrative structure without clear temporal passage for the player. |
-| marine · strange | trench-pulse | science 7, arabic 5, age 8, coherence 6, variety 6 | editor: Typo in node 'b5' Arabic text: 'الظلاست' instead of 'الظلام'.; Transition in node 'c' jumps from deep ocean trench to shallow coral reef spawning instantly within the narrative structure without clear temporal passage for the player. |
+| marine · suspense | vents-mystery | — | failed: Gemini HTTP 503 (review) |
+| marine · comedy | seagrass-midnight-trench | — | failed: Gemini HTTP 503 (review) |
+| marine · mystery | deep-echo | — | failed: Gemini HTTP 503 (review) |
 
-_Gemini requests this step: 12, tokens ≈ 140276_
+_Gemini requests this step: 6, tokens ≈ 45580_
 
