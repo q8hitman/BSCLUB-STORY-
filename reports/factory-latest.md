@@ -1,16 +1,16 @@
-# Story Factory — last run 2026-12-08 21:11 UTC
+# Story Factory — last run 2026-12-09 23:55 UTC
 
 | Attempt | Story | Editor scores | Result |
 |---|---|---|---|
-| classic · adventure | desert-glow | science 4, arabic 4, age 7, coherence 4, variety 4 | editor: World building/creatures mismatch: creatures array lists ['fennec', 'glow-frog', 'mountain-wolf'], but none appear in the text.; Science is extremely vague: refers generically to 'bioluminescent microorganisms' and 'cold-tolerant bacteria' moving uphill on their own. |
-| classic · suspense | cave-whispers | science 6, arabic 6, age 10, coherence 7, variety 6 | editor: Typo in node 'b' Arabic text: 'مَرّات' (marraat - times) instead of 'ممرات' (mumarraat - corridors).; Node 'middle' text introduces the seismic drill twist instantly without letting the player deduce it or interact with the drill directly first. |
-| classic · strange | swamp-signals | science 5, arabic 5, age 9, coherence 5, variety 4 | editor: Middle node m1, m2, m5 all lead to 'c' with identical simple narrative outcomes.; Climax node choices cx1 and cx5 lead to ending 'e1', cx3 and cx4 both lead to ending 'e3', rendering choices redundant. |
+| classic · comedy | swamp-snow-ruins | science 7, arabic 6, age 10, coherence 5, variety 6 | editor: Node 'climax': Frogs thawing out simultaneously inside a freezing ruin and opening a massive sci-fi 'blast door' via sound/chattering is absurdly incoherent with real biology.; Node 'middle': The twist reveals the biological answer directly in the body text before the player makes a choice,  |
+| classic · investigation | desert-tracks | science 6, arabic 5, age 9, coherence 5, variety 4 | editor: Science explanation for UV light under clear night sky lacks realistic context (scorpions fluoresce under artificial blacklight/UV, not ambient starlight/moonlight alone).; Endings e1, e2, and e3 use generic summary templates ('protected their habitat', 'triumph of natural observation'). |
+| classic · mystery | frozen-pulse | — | validator: a: colloquial word in Arabic (use Modern Standard Arabic) |
 
-_Gemini requests this step: 11, tokens ≈ 141051_
+_Gemini requests this step: 12, tokens ≈ 167530_
 
-| marine · investigation | deep-glow | science 4, arabic 5, age 10, coherence 5, variety 6 | editor: b: Glowing hydrothermal vents do not emit light via 'luminescent minerals' reacting with water (piezoluminescence/crystalloluminescence in deep sea vents is extremely faint thermal radiation, not bright visible light flashes). Bioluminescence in vents comes from bacteria or organisms.; middl |
-| marine · strange | — | — | failed: node b: writer gave 0 of 5 choices |
-| marine · mystery | twilight-pulse | science 6, arabic 5, age 9, coherence 6, variety 5 | editor: Node 'a': Arabic translation uses awkward phrasing like 'مظاهرةً سلوك' which sounds like a direct English translation ('exhibiting behavior').; Node 'climax': Choice outcomes and endings feel repetitive and lack concrete mechanistic consequences. |
+| marine · mystery | abyssal-mystery | science 6, arabic 5, age 10, coherence 5, variety 6 | editor: hook.text: 'جناحها الريحي' is an unnatural translation of 'feathered wing' in Arabic.; middle: The natural twist revelation happens abruptly regardless of choices, rendering earlier careful sonar/evidence gathering redundant. |
+| marine · suspense | twilight-depths | science 5, arabic 6, age 9, coherence 5, variety 5 | editor: middle.m4: Uses literal/awkward phrase 'إنذار الكذب' (false alarm) instead of standard terms like 'إنذار خاطئ'.; climax.cl2: Contains a grammatical error in Arabic ('الطلاب والباحثين' - should be 'والباحثون' nominative following 'يتجمع'). |
+| marine · suspense | deep-glow-mystery | science 8, arabic 7, age 9, coherence 8, variety 7 | editor:  |
 
-_Gemini requests this step: 9, tokens ≈ 102985_
+_Gemini requests this step: 13, tokens ≈ 164033_
 
