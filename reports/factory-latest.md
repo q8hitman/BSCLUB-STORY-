@@ -1,16 +1,16 @@
-# Story Factory — last run 2026-12-16 04:10 UTC
+# Story Factory — last run 2026-12-16 19:20 UTC
 
 | Attempt | Story | Editor scores | Result |
 |---|---|---|---|
-| classic · comedy | snow-comedy-mystery | science 4, arabic 3, age 10, coherence 5, variety 6 | editor: Science: 'wood frogs burrowing' in deep arctic snow with yeti crabs / polar bears listed in metadata is biologically incoherent. Wood frogs freeze-tolerant overwintering in leaf litter is misused here, and no real animal adaptations or mechanisms are explained.; Arabic: Severe machine transl |
-| classic · strange | — | — | failed: writer left out ending e1 |
-| classic · mystery | silent-ridge-860 | — | validator: end:e3: colloquial word in Arabic (use Modern Standard Arabic) |
+| classic · suspense | — | — | failed: Gemini HTTP 503 |
+| classic · suspense | ruins-echo | science 3, arabic 4, age 9, coherence 5, variety 4 | editor: creatures: Tagged creatures (fennec, dhub, scorpion) never appear in the text.; science: Real desert biology/mechanisms are missing; 'thermal vent pulsing hot air against rock flutes' is vague physics, not biological science. |
+| classic · strange | cave-whispers | science 4, arabic 4, age 8, coherence 5, variety 5 | editor: The premise sets up subterranean biology (troglobitic organisms/olms), but the middle node twist attributes the drumming to a man-made machine (automated seismic monitor), undermining the biological science premise.; Arabic grammar error in premise: 'إلى غامض من الأحياء' is awkward and gramm |
 
-_Gemini requests this step: 8, tokens ≈ 122906_
+_Gemini requests this step: 11, tokens ≈ 124384_
 
-| marine · comedy | midnight-vent-mystery | science 5, arabic 6, age 10, coherence 5, variety 5 | editor: middle: The scientific explanation connecting hydrothermal vent acoustic pulses directly to coastal mudflats via underground subterranean fissures is scientifically absurd.; a: The Arabic translation of 'amusement' as 'إعجاب وسخرية' introduces contradictory meanings (admiration and mockery). |
-| marine · mystery | vents-mystery | science 6, arabic 5, age 7, coherence 6, variety 6 | editor: Gender agreement error in Arabic node 'd1' text ('يستسلم العقبة' instead of 'تستسلم العقبة').; Scientific mechanism in node 'middle' uses vague 'superheated water rushing through a natural rock pipe' rather than real hydrothermal vent chimney fluid dynamics (e.g., mineral precipitation, flui |
-| marine · adventure | mudflat-vent-mystery | science 5, arabic 4, age 9, coherence 5, variety 5 | editor: middle: The explanation of 'booming' acoustic drum in mudflats due to shallow volcanic vents is vague/scientifically inaccurate regarding coastal mudflat biology (dugongs and deep vent Pompeii worms/yeti crabs mixed together).; climax.c2: Invalid Arabic verb formulation '{g:يُقُق/تُقُق}' for |
+| marine · investigation | tide-mystery | science 8, arabic 5, age 9, coherence 8, variety 7 | editor: Node 'h5' gives evidence 'mud-skipper' which is a fish, but the success text describes glowing ostracods.; Choice 'd4' Arabic text contains broken phrasing: 'آخذاً بالأمان' is ungrammatical Modern Standard Arabic. |
+| marine · comedy | — | — | failed: Gemini HTTP 503 |
+| marine · suspense | — | — | failed: Gemini HTTP 503 |
 
-_Gemini requests this step: 14, tokens ≈ 174923_
+_Gemini requests this step: 9, tokens ≈ 93784_
 
