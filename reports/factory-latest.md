@@ -1,16 +1,16 @@
-# Story Factory — last run 2026-12-17 15:39 UTC
+# Story Factory — last run 2026-12-18 15:38 UTC
 
 | Attempt | Story | Editor scores | Result |
 |---|---|---|---|
-| classic · mystery | — | — | failed: Gemini HTTP 503 |
-| classic · adventure | swamp-whispers | science 5, arabic 4, age 8, coherence 5, variety 4 | failed: Gemini HTTP 503 |
-| classic · mystery | ruined-signal | science 5, arabic 4, age 8, coherence 5, variety 5 | failed: Gemini HTTP 503 |
+| classic · comedy | — | — | failed: Gemini HTTP 503 |
+| classic · investigation | swamp-snow-mystery | science 5, arabic 4, age 9, coherence 5, variety 5 | failed: Gemini HTTP 503 |
+| classic · mystery | frozen-echo | science 4, arabic 5, age 9, coherence 4, variety 4 | failed: Gemini HTTP 503 |
 
-_Gemini requests this step: 8, tokens ≈ 53635_
+_Gemini requests this step: 7, tokens ≈ 40846_
 
-| marine · comedy | midnight-comedy-fish | science 5, arabic 5, age 9, coherence 5, variety 5 | editor: Science: Bioluminescence and hydrothermal vent chemosynthesis are mentioned generically in passing, but the core interaction is anthropomorphic comedy (fish holding microphones made of jellyfish), diluting real marine biology.; Arabic: Severe spelling typo in premise ('ارجوازية' instead of ' |
-| marine · mystery | — | — | failed: Gemini HTTP 503 |
-| marine · investigation | bioluminescent-mystery | science 7, arabic 7, age 10, coherence 7, variety 6 | editor: Node 'middle' text explains photophore bioluminescence inhibition via ash, but the chemical mechanism (luciferin/luciferase disruption vs pH) is slightly hand-wavy.; Node 'c' introduces a net clearing challenge out of nowhere after a thermal vent twist in 'middle'. |
+| marine · comedy | twilight-tickle | science 6, arabic 5, age 8, coherence 5, variety 6 | editor: Pronoun mismatch in choice c-end3 Arabic text: 'احتجنا' (we needed) instead of 'احتاجا' (they needed).; Choice c-end4 and c-end3 both route to ending end:e3, while c-end5 routes to end:e1, missing a dedicated path/resolution for evidence tracking. |
+| marine · adventure | bioluminescent-tide | science 5, arabic 5, age 9, coherence 5, variety 6 | failed: Gemini HTTP 503 |
+| marine · comedy | deep-sea-snack-heist | — | failed: Gemini HTTP 503 |
 
-_Gemini requests this step: 9, tokens ≈ 96243_
+_Gemini requests this step: 9, tokens ≈ 83636_
 
