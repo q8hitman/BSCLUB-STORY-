@@ -1,16 +1,16 @@
-# Story Factory — last run 2026-12-27 15:55 UTC
+# Story Factory — last run 2026-12-28 19:50 UTC
 
 | Attempt | Story | Editor scores | Result |
 |---|---|---|---|
-| classic · mystery | ruins-secret | science 6, arabic 5, age 9, coherence 5, variety 6 | editor: Arabic grammar error in premise: 'أثرة قديمة' should be 'أثر قديم' or 'أنقاض قديمة'.; Arabic grammar error in node a: 'المحلية المتكيف' (gender mismatch, should be 'المتكيفة'). |
-| classic · mystery | — | — | failed: Gemini HTTP 503 |
-| classic · comedy | snowy-comedic-patrol | science 6, arabic 6, age 10, coherence 8, variety 7 | editor: Declared science topics 'forest-myco' and 'desert-heat' do not match the arctic flora/pollen theme of the scenario.; Typo in Arabic text at b: 'بجحبوب اللقاح' (extra letter jiim). |
+| classic · adventure | swamp-lab-mountain | science 5, arabic 3, age 9, coherence 5, variety 6 | editor: Translation of 'axolotl' as 'الأسماك الفضائية' (alien fish) is inaccurate in MSA biology terminology.; BSL levels and spore mechanics are vaguely mentioned without explaining real biological mechanisms (e.g., luciferin-luciferase reaction or specific fungal species). |
+| classic · suspense | cave-echoes | — | failed: fetch failed |
+| classic · strange | desert-whispers | science 6, arabic 5, age 9, coherence 6, variety 6 | editor: Arabic translation in cx4 ('أجهزتها العجيبة الخاصة') is a literal translation of 'wondrous devices', which sounds awkward and incorrect in Modern Standard Arabic.; Science explanation relies on vague sound concepts like 'subwoofer effect' rather than real desert acoustic phenomena (like sing |
 
-_Gemini requests this step: 9, tokens ≈ 96167_
+_Gemini requests this step: 11, tokens ≈ 122968_
 
-| marine · mystery | vents-mystery | science 6, arabic 5, age 10, coherence 7, variety 6 | editor: hook.h-1: Arabic grammar issue ('شعوراً' instead of 'شاعرًا' or 'ليشعر'); middle: Helmholtz resonance explanation is introduced suddenly without building on evidence gathered from choices |
-| marine · comedy | trench-gigiggles | science 7, arabic 7, age 9, coherence 8, variety 7 | editor: Node 'middle' introduces snapping shrimp instantly in the text without requiring the player to investigate clues first.; Node 'b' takes place in a trench biome but introduces amphipods while the main mystery twist (snapping shrimp cavitation) typically occurs in shallower or benthic rocky su |
-| marine · adventure | twilight-glow-drift | science 7, arabic 6, age 9, coherence 7, variety 6 | editor: Repeated reliance on generic swim/glide choices with little consequence; Node 'b' takes place in a mudflat biome, but the text describes pelagic creatures drifting near surface film which clashes with mudflat ecology |
+| marine · investigation | trench-pulse | science 7, arabic 6, age 10, coherence 7, variety 7 | editor: climax: Uses awkward unscientific phrasing ('hydrothermal burp' translated as 'تجشؤ حراري مائي') which sounds odd in Modern Standard Arabic.; endings/e2: Epilogue is slightly generic ('hailed as a protector of marine realms') instead of detailing the specific geological discovery. |
+| marine · suspense | twilight-migration | science 3, arabic 4, age 9, coherence 5, variety 5 | failed: Gemini HTTP 503 (review) |
+| marine · mystery | trench-drumming | science 5, arabic 5, age 9, coherence 6, variety 6 | editor: e1 epilogue has a grammatical error in Arabic: 'تفسرها العلم' should be 'يفسرها العلم' (gender mismatch with العلم).; Science is weak and hand-wavy; Helmholtz resonance is mentioned in choice b-3 but the twist text gives a generic explanation without detailing specific biological or geologic |
 
-_Gemini requests this step: 12, tokens ≈ 145893_
+_Gemini requests this step: 13, tokens ≈ 160978_
 
